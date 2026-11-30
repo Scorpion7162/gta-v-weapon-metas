@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_AUTOSHOTGUN</lockHash>
+			<nameHash>WEAPON_AUTOSHOTGUN</nameHash>
+			<cost value ="14900"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_AUTOSHGN</textLabel>
+			<weaponDesc>WTD_AUTOSHGN</weaponDesc>
+			<weaponTT>WTT_AUTOSHGN</weaponTT>
+			<weaponUppercase>WTU_AUTOSHGN</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_BATTLEAXE</lockHash>
+			<nameHash>WEAPON_BATTLEAXE</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_BATTLEAXE</textLabel>
+			<weaponDesc>WTD_BATTLEAXE</weaponDesc>
+			<weaponTT>WTT_BATTLEAXE</weaponTT>
+			<weaponUppercase>WTU_BATTLEAXE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_COMPACTLAUNCHER</lockHash>
+			<nameHash>WEAPON_COMPACTLAUNCHER</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_CMPGL</textLabel>
+			<weaponDesc>WTD_CMPGL</weaponDesc>
+			<weaponTT>WTT_CMPGL</weaponTT>
+			<weaponUppercase>WTU_CMPGL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_MINISMG</lockHash>
+			<nameHash>WEAPON_MINISMG</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_MINISMG</textLabel>
+			<weaponDesc>WTD_MINISMG</weaponDesc>
+			<weaponTT>WTT_MINISMG</weaponTT>
+			<weaponUppercase>WTU_MINISMG</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_MINISMG_CLIP_01</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_MIMG_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_MINISMG_CLIP_02</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_MIMG_CLIP2</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_PIPEBOMB</lockHash>
+			<nameHash>WEAPON_PIPEBOMB</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_PIPEBOMB</textLabel>
+			<weaponDesc>WTD_PIPEBOMB</weaponDesc>
+			<weaponTT>WTT_PIPEBOMB</weaponTT>
+			<weaponUppercase>WTU_PIPEBOMB</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_POOLCUE</lockHash>
+			<nameHash>WEAPON_POOLCUE</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_POOLCUE</textLabel>
+			<weaponDesc>WTD_POOLCUE</weaponDesc>
+			<weaponTT>WTT_POOLCUE</weaponTT>
+			<weaponUppercase>WTU_POOLCUE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_WRENCH</lockHash>
+			<nameHash>WEAPON_WRENCH</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_WRENCH</textLabel>
+			<weaponDesc>WTD_WRENCH</weaponDesc>
+			<weaponTT>WTT_WRENCH</weaponTT>
+			<weaponUppercase>WTU_WRENCH</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

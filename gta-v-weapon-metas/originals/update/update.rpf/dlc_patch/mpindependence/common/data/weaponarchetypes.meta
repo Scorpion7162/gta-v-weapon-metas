@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+		
+		<!-- ### firework launcher ### -->
+		<Item>
+			<modelName>W_LR_FIREWORK</modelName>
+			<txdName>W_LR_FIREWORK</txdName>
+			<ptfxAssetName>wpn_indep_firework</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>W_LR_Firework_Rocket</modelName>
+			<txdName>W_LR_Firework_Rocket</txdName>
+			<ptfxAssetName>proj_indep_firework</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_musket</modelName>
+			<txdName>w_ar_musket</txdName>
+			<ptfxAssetName>wpn_musket</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>p_w_ar_musket_chrg</modelName>
+			<txdName>p_w_ar_musket_chrg</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

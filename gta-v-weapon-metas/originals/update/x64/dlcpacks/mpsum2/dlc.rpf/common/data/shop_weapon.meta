@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_TACTICALRIFLE</lockHash>
+			<nameHash>WEAPON_TACTICALRIFLE</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_TACRIFLE</textLabel>
+			<weaponDesc>WTD_TACRIFLE</weaponDesc>
+			<weaponTT>WTT_TACRIFLE</weaponTT>
+			<weaponUppercase>WTU_TACRIFLE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_AT_AR_FLSH_REH</componentName>
+					<cost value = "150"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>	
+				<Item>
+					<componentName>COMPONENT_TACTICALRIFLE_CLIP_02</componentName>
+					<cost value = "150"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_CR_CLIP2</componentDesc>
+				</Item>	
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP_02</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>	
+				<Item>
+					<componentName>COMPONENT_AT_AR_AFGRIP</componentName>
+					<cost value = "132"/>
+					<textLabel>WCT_GRIP</textLabel>
+					<componentDesc>WCD_GRIP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_PRECISIONRIFLE</lockHash>
+			<nameHash>WEAPON_PRECISIONRIFLE</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_PRCSRIFLE</textLabel>
+			<weaponDesc>WTD_PRCSRIFLE</weaponDesc>
+			<weaponTT>WTT_PRCSRIFLE</weaponTT>
+			<weaponUppercase>WTU_PRCSRIFLE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>			
+			</weaponComponents>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

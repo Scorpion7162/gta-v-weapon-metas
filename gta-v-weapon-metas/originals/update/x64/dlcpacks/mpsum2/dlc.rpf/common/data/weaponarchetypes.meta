@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+		
+	<!-- Ambient -->
+	
+	<Item>
+		<modelName>W_AM_DigiScanner_REH</modelName>
+		<txdName>W_AM_DigiScanner_REH</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+		<!-- Rifles -->
+	
+	<Item>
+		<modelName>W_AR_CarbineRifle_REH</modelName>
+		<txdName>W_AR_CarbineRifle_REH</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_SR_PrecisionRifle_REH</modelName>
+		<txdName>W_SR_PrecisionRifle_REH</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_SR_W_SR_PrecisionRifle_REH_Mag1</modelName>
+		<txdName>W_SR_W_SR_PrecisionRifle_REH_Mag1</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_AT_AR_Flsh_REH</modelName>
+		<txdName>W_AT_AR_Flsh_REH</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="30"/>
+	</Item>
+	
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

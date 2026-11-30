@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+		
+		<!-- Aircraft Bombs -->
+		<Item>
+			<modelName>W_Smug_Bomb_01</modelName>
+			<txdName>W_Smug_Bomb_01</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>W_Smug_Bomb_02</modelName>
+			<txdName>W_Smug_Bomb_02</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>W_Smug_Bomb_03</modelName>
+			<txdName>W_Smug_Bomb_03</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>W_Smug_Bomb_04</modelName>
+			<txdName>W_Smug_Bomb_04</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+
+		<!-- Aircraft Missiles -->
+		<Item>
+			<modelName>W_Smug_AirMissile_01</modelName>
+			<txdName>W_Smug_AirMissile_01</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>W_Smug_AirMissile_01b</modelName>
+			<txdName>W_Smug_AirMissile_01b</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>W_Smug_AirMissile_02</modelName>
+			<txdName>W_Smug_AirMissile_02</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>W_Smug_AirMissile_02b</modelName>
+			<txdName>W_Smug_AirMissile_02b</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+				
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

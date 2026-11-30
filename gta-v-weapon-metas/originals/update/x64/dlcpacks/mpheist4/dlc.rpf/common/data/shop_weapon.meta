@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_COMBATSHOTGUN</lockHash>
+			<nameHash>WEAPON_COMBATSHOTGUN</nameHash>
+			<cost value ="1000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_CMBSHGN</textLabel>
+			<weaponDesc>WTD_CMBSHGN</weaponDesc>
+			<weaponTT>WTT_CMBSHGN</weaponTT>
+			<weaponUppercase>WTU_CMBSHGN</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_AT_AR_FLSH</componentName>
+					<cost value = "150"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP</componentName>
+					<cost value = "815"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_GADGETPISTOL</lockHash>
+			<nameHash>WEAPON_GADGETPISTOL</nameHash>
+			<cost value ="1000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_GDGTPST</textLabel>
+			<weaponDesc>WTD_GDGTPST</weaponDesc>
+			<weaponTT>WTT_GDGTPST</weaponTT>
+			<weaponUppercase>WTU_GDGTPST</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_MILITARYRIFLE</lockHash>
+			<nameHash>WEAPON_MILITARYRIFLE</nameHash>
+			<cost value ="1000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_MLTRYRFL</textLabel>
+			<weaponDesc>WTD_MLTRYRFL</weaponDesc>
+			<weaponTT>WTT_MLTRYRFL</weaponTT>
+			<weaponUppercase>WTU_MLTRYRFL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_MILITARYRIFLE_CLIP_01</componentName>
+					<cost value = "99"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_MILITARYRIFLE_CLIP_02</componentName>
+					<cost value = "105"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_MILITARYRIFLE_SIGHT_01</componentName>
+					<cost value = "132"/>
+					<textLabel>WCT_MRFL_SIGHT</textLabel>
+					<componentDesc>WCD_MRFL_SIGHT</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_SCOPE_SMALL</componentName>
+					<cost value = "132"/>
+					<textLabel>WCT_SCOPE_SML</textLabel>
+					<componentDesc>WCD_SCOPE_SML</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_FLSH</componentName>
+					<cost value = "150"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP</componentName>
+					<cost value = "815"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

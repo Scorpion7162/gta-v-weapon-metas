@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+
+		<!-- WEAPON_MARKSMANPISTOL -->
+		<Item>
+			<modelName>W_PI_SingleShot</modelName>
+			<txdName>W_PI_SingleShot</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>W_PI_SingleShot_Shell</modelName>
+			<txdName>W_PI_SingleShot_Shell</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>		
+	
+		<!-- WEAPON_KNUCKLE -->
+		<Item>
+			<modelName>W_ME_Knuckle</modelName>
+			<txdName>W_ME_Knuckle</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_02</modelName>
+			<txdName>W_ME_Knuckle_02</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_BG</modelName>
+			<txdName>W_ME_Knuckle_BG</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_DLR</modelName>
+			<txdName>W_ME_Knuckle_DLR</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_DMD</modelName>
+			<txdName>W_ME_Knuckle_DMD</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_HT</modelName>
+			<txdName>W_ME_Knuckle_HT</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_LV</modelName>
+			<txdName>W_ME_Knuckle_LV</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_PC</modelName>
+			<txdName>W_ME_Knuckle_PC</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_SLG</modelName>
+			<txdName>W_ME_Knuckle_SLG</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_ME_Knuckle_VG</modelName>
+			<txdName>W_ME_Knuckle_VG</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

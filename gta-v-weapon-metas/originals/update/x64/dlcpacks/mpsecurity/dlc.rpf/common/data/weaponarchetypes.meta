@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+  
+  <!-- Compact Grenade Launcher -->
+
+	<Item>
+		<modelName>W_LR_CompactML</modelName>
+		<txdName>W_LR_CompactML</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_LR_CompactML_Mag1</modelName>
+		<txdName>W_LR_CompactML_Mag1</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_LR_ML_40mm</modelName>
+		<txdName>W_LR_ML_40mm</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<!-- Pump Shotgun - Chop Skin -->
+
+	<Item>
+		<modelName>W_SG_PumpShotgun_CHS</modelName>
+		<txdName>W_SG_PumpShotgun_CHS</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<!-- Micro SMG - Lamar Skin -->
+
+	<Item>
+		<modelName>W_SB_MicroSMG_LAS</modelName>
+		<txdName>W_SB_MicroSMG_LAS</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+		<!-- Pistol - Studio Skin -->
+
+	<Item>
+		<modelName>W_PI_APPistol_STS</modelName>
+		<txdName>W_PI_APPistol_STS</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+		
+	<!-- Ambient -->
+	
+	<Item>
+		<modelName>W_AM_Jerrycan_SF</modelName>
+		<txdName>W_AM_Jerrycan_SF</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<!-- Heavy Rifle H -->
+
+	<Item>
+		<modelName>W_AR_HeavyRifleH</modelName>
+		<txdName>W_AR_HeavyRifleH</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_AT_HRH_Camo1</modelName>
+		<txdName>W_AT_HRH_Camo1</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_AR_HeavyRifleH_Sight</modelName>
+		<txdName>W_AR_HeavyRifleH_Sight</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

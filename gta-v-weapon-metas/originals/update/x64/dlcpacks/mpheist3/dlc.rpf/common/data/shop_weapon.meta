@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_CERAMICPISTOL</lockHash>
+			<nameHash>WEAPON_CERAMICPISTOL</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_CERPST</textLabel>
+			<weaponDesc>WTD_CERPST</weaponDesc>
+			<weaponTT>WTT_CERPST</weaponTT>
+			<weaponUppercase>WTU_CERPST</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_CERAMICPISTOL_CLIP_01</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_CERAMICPISTOL_CLIP_02</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_CERAMICPISTOL_SUPP</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_PI_SUPP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_HAZARDCAN</lockHash>
+			<nameHash>WEAPON_HAZARDCAN</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_HAZARDCAN</textLabel>
+			<weaponDesc>WTD_HAZARDCAN</weaponDesc>
+			<weaponTT>WTT_HAZARDCAN</weaponTT>
+			<weaponUppercase>WTU_HAZARDCAN</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_NAVYREVOLVER</lockHash>
+			<nameHash>WEAPON_NAVYREVOLVER</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_REV_NV</textLabel>
+			<weaponDesc>WTD_REV_NV</weaponDesc>
+			<weaponTT>WTT_REV_NV</weaponTT>
+			<weaponUppercase>WTU_REV_NV</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

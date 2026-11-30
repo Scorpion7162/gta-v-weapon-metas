@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_FIREWORK</lockHash>
+			<nameHash>WEAPON_FIREWORK</nameHash>
+			<cost value ="65000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_FIREWRK</textLabel>
+			<weaponDesc>WTD_FIREWRK</weaponDesc>
+			<weaponTT>WTT_FIREWRK</weaponTT>
+			<weaponUppercase>WTU_FIREWRK</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_FIREWORK_CLIP_01</componentName>
+					<cost value = "9960"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_FWRK_CLIP1</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_MUSKET</lockHash>
+			<nameHash>WEAPON_MUSKET</nameHash>
+			<cost value ="21400"/>
+			<ammoCost value="15"/>
+			<textLabel>WT_MUSKET</textLabel>
+			<weaponDesc>WTD_MUSKET</weaponDesc>
+			<weaponTT>WTT_MUSKET</weaponTT>
+			<weaponUppercase>WTU_MUSKET</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_MUSKET_CLIP_01</componentName>
+					<cost value = "9960"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_MSKT_CLIP1</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

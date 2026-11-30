@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_TECPISTOL</lockHash>
+			<nameHash>WEAPON_TECPISTOL</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_TECPISTOL</textLabel>
+			<weaponDesc>WTD_TECPISTOL</weaponDesc>
+			<weaponTT>WTT_TECPISTOL</weaponTT>
+			<weaponUppercase>WTU_TECPISTOL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_TECPISTOL_CLIP_01</componentName>
+					<cost value = "0"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_TECP_CLIP1</componentDesc>
+				</Item>	
+				<Item>
+					<componentName>COMPONENT_TECPISTOL_CLIP_02</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_TECP_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP_02</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>	
+				<Item>
+					<componentName>COMPONENT_AT_SCOPE_MACRO</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_SCOPE_MAC2</textLabel>
+					<componentDesc>WCD_SCOPE_MAC</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

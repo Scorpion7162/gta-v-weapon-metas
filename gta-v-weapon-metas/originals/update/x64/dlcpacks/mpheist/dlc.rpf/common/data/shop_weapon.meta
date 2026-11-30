@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_FLAREGUN</lockHash>
+			<nameHash>WEAPON_FLAREGUN</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_FLAREGUN</textLabel>
+			<weaponDesc>WTD_FLAREGUN</weaponDesc>
+			<weaponTT>WTT_FLAREGUN</weaponTT>
+			<weaponUppercase>WTU_FLAREGUN</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

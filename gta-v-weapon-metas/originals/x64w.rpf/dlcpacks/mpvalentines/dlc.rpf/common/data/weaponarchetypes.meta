@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+		
+		<!-- ### heavy rifle ### -->
+		<Item>
+			<modelName>w_sb_gusenberg</modelName>
+			<txdName>w_sb_gusenberg</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_gusenberg_mag1</modelName>
+			<txdName>w_sb_gusenberg_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_gusenberg_mag2</modelName>
+			<txdName>w_sb_gusenberg_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_PROXMINE</lockHash>
+			<nameHash>WEAPON_PROXMINE</nameHash>
+			<cost value ="1000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_PRXMINE</textLabel>
+			<weaponDesc>WTD_PRXMINE</weaponDesc>
+			<weaponTT>WTT_PRXMINE</weaponTT>
+			<weaponUppercase>WTU_PRXMINE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_HOMINGLAUNCHER</lockHash>
+			<nameHash>WEAPON_HOMINGLAUNCHER</nameHash>
+			<cost value ="165000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_HOMLNCH</textLabel>
+			<weaponDesc>WTD_HOMLNCH</weaponDesc>
+			<weaponTT>WTT_HOMLNCH</weaponTT>
+			<weaponUppercase>WTU_HOMLNCH</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

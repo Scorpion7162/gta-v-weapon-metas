@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_PISTOLXM3</lockHash>
+			<nameHash>WEAPON_PISTOLXM3</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_PISTOLXM3</textLabel>
+			<weaponDesc>WTD_PISTOLXM3</weaponDesc>
+			<weaponTT>WTT_PISTOLXM3</weaponTT>
+			<weaponUppercase>WTU_PISTOLXM3</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_PISTOLXM3_CLIP_01</componentName>
+					<cost value = "0"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_PXM3_CLIP1</componentDesc>
+				</Item>	
+				<Item>
+					<componentName>COMPONENT_PISTOLXM3_SUPP</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_PI_SUPP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_CANDYCANE</lockHash>
+			<nameHash>WEAPON_CANDYCANE</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_CANDYCANE</textLabel>
+			<weaponDesc>WTD_CANDYCANE</weaponDesc>
+			<weaponTT>WTT_CANDYCANE</weaponTT>
+			<weaponUppercase>WTU_CANDYCANE</weaponUppercase>
+			<id value = "32"/>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_RAILGUNXM3</lockHash>
+			<nameHash>WEAPON_RAILGUNXM3</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_RAILGUNXM3</textLabel>
+			<weaponDesc>WTD_RAILGUNXM3</weaponDesc>
+			<weaponTT>WTT_RAILGUNXM3</weaponTT>
+			<weaponUppercase>WTU_RAILGUNXM3</weaponUppercase>
+			<id value = "32"/>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

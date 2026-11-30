@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+ 
+
+		<!-- Bullpup -->
+
+	<Item>
+		<modelName>W_AR_BullpupRifleM42</modelName>
+		<txdName>W_AR_BullpupRifleM42</txdName>
+		<ptfxAssetName>weap_gr_weapons</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_AR_BullpupRifleM42_mag2</modelName>
+		<txdName>W_AR_BullpupRifleM42_mag2</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>	
+	
+	<Item>
+		<modelName>W_AT_AR_Scope_Small_M42</modelName>
+		<txdName>W_AT_AR_Scope_Small_M42</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>	
+
+	<Item>
+		<modelName>W_AT_AR_Flsh_M42</modelName>
+		<txdName>W_AT_AR_Flsh_M42</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>		
+
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

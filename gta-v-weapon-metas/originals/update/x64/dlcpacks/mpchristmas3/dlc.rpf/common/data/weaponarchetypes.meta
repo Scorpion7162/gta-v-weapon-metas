@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+		
+				<!-- Handguns -->
+				
+	<Item>
+		<modelName>W_ME_Candy_XM3</modelName>
+		<txdName>W_ME_Candy_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_PI_Pistol_XM3</modelName>
+		<txdName>W_PI_Pistol_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_PI_Pistol_XM3_Mag1</modelName>
+		<txdName>W_PI_Pistol_XM3_Mag1</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_PI_Pistol_XM3_Supp</modelName>
+		<txdName>W_PI_Pistol_XM3_Supp</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_AM_Papers_XM3</modelName>
+		<txdName>W_AM_Papers_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+				
+				<!-- Bat Skins -->
+			
+	<Item>
+		<modelName>W_ME_Bat_XM3</modelName>
+		<txdName>W_ME_Bat_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_01</modelName>
+		<txdName>W_ME_Bat_XM3_01</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_02</modelName>
+		<txdName>W_ME_Bat_XM3_02</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_03</modelName>
+		<txdName>W_ME_Bat_XM3_03</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_04</modelName>
+		<txdName>W_ME_Bat_XM3_04</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_05</modelName>
+		<txdName>W_ME_Bat_XM3_05</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_06</modelName>
+		<txdName>W_ME_Bat_XM3_06</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_07</modelName>
+		<txdName>W_ME_Bat_XM3_07</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_08</modelName>
+		<txdName>W_ME_Bat_XM3_08</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Bat_XM3_09</modelName>
+		<txdName>W_ME_Bat_XM3_09</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+					<!-- Knife Skins -->
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3</modelName>
+		<txdName>W_ME_Knife_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_01</modelName>
+		<txdName>W_ME_Knife_XM3_01</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_02</modelName>
+		<txdName>W_ME_Knife_XM3_02</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_03</modelName>
+		<txdName>W_ME_Knife_XM3_03</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_04</modelName>
+		<txdName>W_ME_Knife_XM3_04</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_05</modelName>
+		<txdName>W_ME_Knife_XM3_05</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_06</modelName>
+		<txdName>W_ME_Knife_XM3_06</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_07</modelName>
+		<txdName>W_ME_Knife_XM3_07</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_08</modelName>
+		<txdName>W_ME_Knife_XM3_08</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_ME_Knife_XM3_09</modelName>
+		<txdName>W_ME_Knife_XM3_09</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+				<!-- Micro SMG - Juggalo Themed Skin -->
+
+	<Item>
+		<modelName>W_SB_MicroSMG_XM3</modelName>
+		<txdName>W_SB_MicroSMG_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+				<!-- Pump Shotgun - Juggalo Themed Skin  -->
+
+	<Item>
+		<modelName>W_SG_PumpShotgun_XM3</modelName>
+		<txdName>W_SG_PumpShotgun_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+				<!-- Laser Gun -->
+	
+	<Item>
+		<modelName>W_AR_RailGun_XM3</modelName>
+		<txdName>W_AR_RailGun_XM3</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+				<!-- Attachments - Camo - Pistol Mk2 - Seasons Greetings Skin-->
+				
+	<Item>
+			<modelName>W_PI_PistolMK2_Camo_Sl_SG</modelName>
+			<txdName>W_PI_PistolMK2_Camo_Sl_SG</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+	</Item>
+	
+	<Item>
+			<modelName>W_PI_PistolMK2_camo_SG</modelName>
+			<txdName>W_PI_PistolMK2_camo_SG</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+	</Item>
+	
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

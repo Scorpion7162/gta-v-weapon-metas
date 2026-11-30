@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WeaponShopItemArray>
+  <weaponShopItems>
+    <Item>
+      <lockHash>CU_WEP_REVOLVER</lockHash>
+      <cost value="3450" />
+      <textLabel>WT_REVOLVER</textLabel>
+      <ammoCost value="10" />
+      <nameHash>WEAPON_REVOLVER</nameHash>
+      <weaponDesc>WTD_REVOLVER</weaponDesc>
+      <weaponTT>WTT_REVOLVER</weaponTT>
+      <weaponUppercase>WTU_REVOLVER</weaponUppercase>
+      <weaponComponents>
+		<Item>
+		  <componentName>COMPONENT_REVOLVER_VARMOD_BOSS</componentName>
+		  <cost value = "12150"/>
+		  <textLabel>WCT_REV_VARB</textLabel>
+		  <componentDesc>WCD_REV_VARB</componentDesc>
+		</Item>
+		<Item>
+		  <componentName>COMPONENT_REVOLVER_VARMOD_GOON</componentName>
+		  <cost value = "12150"/>
+		  <textLabel>WCT_REV_VARG</textLabel>
+		  <componentDesc>WCD_REV_VARG</componentDesc>
+		</Item>
+      </weaponComponents>
+    </Item>
+    <Item>
+      <lockHash>CU_WEP_SWITCHBLADE</lockHash>
+      <cost value="2000" />
+      <textLabel>WT_SWBLADE</textLabel>
+      <ammoCost value="100" />
+      <nameHash>WEAPON_SWITCHBLADE</nameHash>
+      <weaponDesc>WTD_SWBLADE</weaponDesc>
+      <weaponTT>WTT_SWBLADE</weaponTT>
+      <weaponUppercase>WTU_SWBLADE</weaponUppercase>
+      <weaponComponents>
+		<Item>
+		  <componentName>COMPONENT_SWITCHBLADE_VARMOD_BASE</componentName>
+		  <cost value = "12150"/>
+		  <textLabel>WCT_SB_BASE</textLabel>
+		  <componentDesc>WCD_VAR_DESC</componentDesc>
+		</Item>
+		<Item>
+		  <componentName>COMPONENT_SWITCHBLADE_VARMOD_VAR1</componentName>
+		  <cost value = "12150"/>
+		  <textLabel>WCT_SB_VAR1</textLabel>
+		  <componentDesc>WCD_VAR_DESC</componentDesc>
+		</Item>
+		<Item>
+		  <componentName>COMPONENT_SWITCHBLADE_VARMOD_VAR2</componentName>
+		  <cost value = "12150"/>
+		  <textLabel>WCT_SB_VAR2</textLabel>
+		  <componentDesc>WCD_VAR_DESC</componentDesc>
+		</Item>
+      </weaponComponents>
+    </Item>
+  </weaponShopItems>
+  <nameHash>NONE</nameHash>
+</WeaponShopItemArray>

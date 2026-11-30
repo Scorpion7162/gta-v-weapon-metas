@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+	
+	<!-- Handguns -->
+	
+	<Item>
+		<modelName>W_PI_Wep2_Gun</modelName>
+		<txdName>W_PI_Wep2_Gun</txdName>
+		<ptfxAssetName>weap_xm_revolver</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_PI_Wep2_Gun_mag1</modelName>
+		<txdName>W_PI_Wep2_Gun</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	
+	<Item>
+		<modelName>W_PI_Ceramic_Pistol</modelName>
+		<txdName>W_PI_Ceramic_Pistol</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_PI_Ceramic_Mag1</modelName>
+		<txdName>W_PI_Ceramic_Mag1</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+	<Item>
+		<modelName>W_PI_Ceramic_Supp</modelName>
+		<txdName>W_PI_Ceramic_Supp</txdName>
+		<ptfxAssetName>null</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+
+	<!-- Jerrycan -->
+	
+	<Item>
+		<modelName>W_CH_Jerrycan</modelName>
+		<txdName>W_CH_Jerrycan</txdName>
+		<ptfxAssetName>weap_ch_weapons</ptfxAssetName>
+		<lodDist value="50"/>
+	</Item>
+
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

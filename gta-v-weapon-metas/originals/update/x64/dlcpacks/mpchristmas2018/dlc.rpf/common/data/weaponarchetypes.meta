@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+	
+		<Item>
+		  <modelName>w_pi_raygun</modelName>
+		  <txdName>w_pi_raygun</txdName>
+		  <ptfxAssetName>weap_xs_weapons</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+		  <modelName>w_pi_raygun_ev</modelName>
+		  <txdName>w_pi_raygun_ev</txdName>
+		  <ptfxAssetName>weap_xs_weapons</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ex_arena_landmine_01b</modelName>
+			<txdName>w_ex_arena_landmine_01b</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_srifle</modelName>
+			<txdName>w_ar_srifle</txdName>
+			<ptfxAssetName>weap_xs_weapons</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_sminigun</modelName>
+			<txdName>w_mg_sminigun</txdName>
+			<ptfxAssetName>weap_xs_weapons</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>W_Arena_AirMissile_01a</modelName>
+			<txdName>W_Arena_AirMissile_01a</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

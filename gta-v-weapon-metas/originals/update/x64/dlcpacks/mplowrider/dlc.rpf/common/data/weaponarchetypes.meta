@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+		
+		<!-- Machete -->
+		<Item>
+		  <modelName>w_me_machette_lr</modelName>
+		  <txdName>w_me_machette_lr</txdName>
+		  <ptfxAssetName>NULL</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		
+		<!-- Machine Pistol -->
+		<Item>
+		  <modelName>w_sb_compactsmg</modelName>
+		  <txdName>w_sb_compactsmg</txdName>
+		  <ptfxAssetName>NULL</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_compactsmg_mag1</modelName>
+			<txdName>w_sb_compactsmg_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_compactsmg_mag2</modelName>
+			<txdName>w_sb_compactsmg_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+
+		<!-- Weapon Variant Models -->
+		<Item>
+			<modelName>w_ar_bullpuprifle_luxe</modelName>
+			<txdName>w_ar_bullpuprifle_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_bullpuprifle_luxe_mag1</modelName>
+			<txdName>w_ar_bullpuprifle_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_bullpuprifle_luxe_mag2</modelName>
+			<txdName>w_ar_bullpuprifle_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_luxe</modelName>
+			<txdName>w_ar_specialcarbine_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_luxe_mag1</modelName>
+			<txdName>w_ar_specialcarbine_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_luxe_mag2</modelName>
+			<txdName>w_ar_specialcarbine_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_combatmg_luxe</modelName>
+			<txdName>w_mg_combatmg_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_combatmg_luxe_mag1</modelName>
+			<txdName>w_mg_combatmg_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_combatmg_luxe_mag2</modelName>
+			<txdName>w_mg_combatmg_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_mg_luxe</modelName>
+			<txdName>w_mg_mg_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_mg_luxe_mag1</modelName>
+			<txdName>w_mg_mg_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_mg_mg_luxe_mag2</modelName>
+			<txdName>w_mg_mg_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_luxe</modelName>
+			<txdName>w_pi_combatpistol_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_luxe_mag1</modelName>
+			<txdName>w_pi_combatpistol_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_luxe_mag2</modelName>
+			<txdName>w_pi_combatpistol_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_pi_sns_pistol_luxe</modelName>
+			<txdName>w_pi_sns_pistol_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_pi_sns_pistol_luxe_mag1</modelName>
+			<txdName>w_pi_sns_pistol_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_pi_sns_pistol_luxe_mag2</modelName>
+			<txdName>w_pi_sns_pistol_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_luxe</modelName>
+			<txdName>w_sb_assaultsmg_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_luxe_mag1</modelName>
+			<txdName>w_sb_assaultsmg_luxe_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_luxe_mag2</modelName>
+			<txdName>w_sb_assaultsmg_luxe_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>
+		<Item>
+			<modelName>w_sg_pumpshotgun_luxe</modelName>
+			<txdName>w_sg_pumpshotgun_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		
+		<!-- Weapon Variant Models -->
+		<Item>
+			<modelName>w_at_scope_small_02a_luxe</modelName>
+			<txdName>w_at_scope_small_02a_luxe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="30"/>
+		</Item>	
+		
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

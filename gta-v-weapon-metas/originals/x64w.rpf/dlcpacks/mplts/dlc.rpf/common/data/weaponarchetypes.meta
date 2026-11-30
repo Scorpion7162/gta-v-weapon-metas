@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+		<!-- Heavy Shotgun -->
+		<Item>
+		  <modelName>w_sg_heavyshotgun</modelName>
+		  <txdName>w_sg_heavyshotgun</txdName>
+		  <ptfxAssetName>NULL</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+		  <modelName>w_sg_heavyshotgun_mag1</modelName>
+		  <txdName>w_sg_heavyshotgun_mag1</txdName>
+		  <ptfxAssetName>null</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+		  <modelName>w_sg_heavyshotgun_mag2</modelName>
+		  <txdName>w_sg_heavyshotgun_mag2</txdName>
+		  <ptfxAssetName>null</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<!-- Marksman Rifle -->
+		<Item>
+		  <modelName>w_sr_marksmanrifle</modelName>
+		  <txdName>w_sr_marksmanrifle</txdName>
+		  <ptfxAssetName>NULL</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+		  <modelName>w_sr_marksmanrifle_mag1</modelName>
+		  <txdName>w_sr_marksmanrifle_mag1</txdName>
+		  <ptfxAssetName>null</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+		<Item>
+		  <modelName>w_sr_marksmanrifle_mag2</modelName>
+		  <txdName>w_sr_marksmanrifle_mag2</txdName>
+		  <ptfxAssetName>null</ptfxAssetName>
+		  <lodDist value="50"/>
+		</Item>
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

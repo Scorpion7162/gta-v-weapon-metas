@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_EMPLAUNCHER</lockHash>
+			<nameHash>WEAPON_EMPLAUNCHER</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_EMPL</textLabel>
+			<weaponDesc>WTD_EMPL</weaponDesc>
+			<weaponTT>WTT_EMPL</weaponTT>
+			<weaponUppercase>WTU_EMPL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_HEAVYRIFLE</lockHash>
+			<nameHash>WEAPON_HEAVYRIFLE</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_HEAVYRIFLE</textLabel>
+			<weaponDesc>WTD_HEAVYRIFLE</weaponDesc>
+			<weaponTT>WTT_HEAVYRIFLE</weaponTT>
+			<weaponUppercase>WTU_HEAVYRIFLE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_HEAVYRIFLE_CLIP_01</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_HVRFL_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_HEAVYRIFLE_CLIP_02</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_HVRFL_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_HEAVYRIFLE_SIGHT_01</componentName>
+					<cost value = "132"/>
+					<textLabel>WCT_HVYRFLE_SIG</textLabel>
+					<componentDesc>WCD_HVRFL_SIG</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_SCOPE_MEDIUM</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_SCOPE_LRG</textLabel>
+					<componentDesc>WCD_SCOPE_LRG</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_FLSH</componentName>
+					<cost value = "150"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP</componentName>
+					<cost value = "815"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_AFGRIP</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_GRIP</textLabel>
+					<componentDesc>WCD_GRIP</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_HEAVYRIFLE_CAMO1</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_VAR_FAM</textLabel>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_FERTILIZERCAN</lockHash>
+			<nameHash>WEAPON_FERTILIZERCAN</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_FERTILIZERCAN</textLabel>
+			<weaponDesc>WTD_FERTILIZERCAN</weaponDesc>
+			<weaponTT>WTT_FERTLIZERCAN</weaponTT>
+			<weaponUppercase>WTU_FERTILIZERCAN</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_STUNGUN_MP</lockHash>
+			<nameHash>WEAPON_STUNGUN_MP</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_STNGUNMP</textLabel>
+			<weaponDesc>WTD_STNGUNMP</weaponDesc>
+			<weaponTT>WTT_STNGUNMP</weaponTT>
+			<weaponUppercase>WTU_STNGUNMP</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

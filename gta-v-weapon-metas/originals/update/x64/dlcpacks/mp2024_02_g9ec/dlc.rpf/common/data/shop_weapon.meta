@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_STRKLR</lockHash>
+			<nameHash>WEAPON_STRICKLER</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_STRKLR</textLabel>
+			<weaponDesc>WTD_STRKLR</weaponDesc>
+			<weaponTT>WTT_STRKLR</weaponTT>
+			<weaponUppercase>WTU_STRKLR</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

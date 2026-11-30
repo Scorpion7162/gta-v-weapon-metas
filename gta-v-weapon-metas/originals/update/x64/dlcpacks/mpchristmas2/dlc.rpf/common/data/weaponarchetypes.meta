@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+
+		<!-- WEAPON_PROXMINE -->
+		<Item>
+			<modelName>W_EX_APMine</modelName>
+			<txdName>W_EX_APMine</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+	
+		<!-- WEAPON_SNOWBALL -->
+		<Item>
+			<modelName>W_EX_Snowball</modelName>
+			<txdName>W_EX_Snowball</txdName>
+			<ptfxAssetName>proj_xmas_snowball</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+
+		<!-- WEAPON_HOMINGLAUNCHER -->
+		<Item>
+			<modelName>W_LR_Homing</modelName>
+			<txdName>W_LR_Homing</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		<Item>
+			<modelName>W_LR_Homing_Rocket</modelName>
+			<txdName>W_LR_Homing_Rocket</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100"/>
+		</Item>
+		
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

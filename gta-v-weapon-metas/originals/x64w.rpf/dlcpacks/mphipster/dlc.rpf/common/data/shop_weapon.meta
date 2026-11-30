@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WeaponShopItemArray>
+  <weaponShopItems>
+    <Item>
+      <lockHash>CU_WEP_DAGGER</lockHash>
+      <cost value="2000" />
+      <textLabel>WT_DAGGER</textLabel>
+      <ammoCost value="100" />
+      <nameHash>WEAPON_DAGGER</nameHash>
+      <weaponDesc>WTD_DAGGER</weaponDesc>
+      <weaponTT>WTT_DAGGER</weaponTT>
+      <weaponUppercase>WTU_DAGGER</weaponUppercase>
+      <weaponComponents />
+    </Item>
+    <Item>
+      <lockHash>CU_WEP_VINTAGEPISTOL</lockHash>
+      <cost value="3450" />
+      <textLabel>WT_VPISTOL</textLabel>
+      <ammoCost value="10" />
+      <nameHash>WEAPON_VINTAGEPISTOL</nameHash>
+      <weaponDesc>WTD_VPISTOL</weaponDesc>
+      <weaponTT>WTT_VPISTOL</weaponTT>
+      <weaponUppercase>WTU_VPISTOL</weaponUppercase>
+      <weaponComponents>
+        <Item>
+          <lockHash />
+          <cost value="9275" />
+          <textLabel>WCT_CLIP1</textLabel>
+          <componentName>COMPONENT_VINTAGEPISTOL_CLIP_01</componentName>
+          <componentDesc>WCD_VPST_CLIP1</componentDesc>
+          <id value="0" />
+        </Item>
+        <Item>
+          <lockHash />
+          <cost value="9275" />
+          <textLabel>WCT_CLIP2</textLabel>
+          <componentName>COMPONENT_VINTAGEPISTOL_CLIP_02</componentName>
+          <componentDesc>WCD_VPST_CLIP2</componentDesc>
+          <id value="0" />
+        </Item>
+		<Item>
+			<componentName>COMPONENT_AT_PI_SUPP</componentName>
+			<cost value = "12150"/>
+			<textLabel>WCT_SUPP</textLabel>
+			<componentDesc>WCD_PI_SUPP</componentDesc>
+		</Item>
+      </weaponComponents>
+    </Item>
+  </weaponShopItems>
+  <nameHash>NONE</nameHash>
+</WeaponShopItemArray>

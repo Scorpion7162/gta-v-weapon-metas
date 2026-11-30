@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_STUNROD</lockHash>
+			<nameHash>WEAPON_STUNROD</nameHash>
+			<cost value ="2000"/>
+			<ammoCost value="0"/>
+			<textLabel>WT_STUNROD</textLabel>
+			<weaponDesc>WTD_STUNROD</weaponDesc>
+			<weaponTT>WTT_STUNROD</weaponTT>
+			<weaponUppercase>WTU_STUNROD</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

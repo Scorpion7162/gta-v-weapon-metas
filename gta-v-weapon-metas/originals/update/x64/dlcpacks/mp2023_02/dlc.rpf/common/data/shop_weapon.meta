@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_BATTLERIFLE</lockHash>
+			<nameHash>WEAPON_BATTLERIFLE</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_BATTLERIFLE</textLabel>
+			<weaponDesc>WTD_BATTLERIFLE</weaponDesc>
+			<weaponTT>WTT_BATTLERIFLE</weaponTT>
+			<weaponUppercase>WTU_BATTLERIFLE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_BATTLERIFLE_CLIP_01</componentName>
+					<cost value = "0"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_BTRIF_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_BATTLERIFLE_CLIP_02</componentName>
+					<cost value = "0"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_BTRIF_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP</componentName>
+					<cost value = "500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>		
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_SNOWLAUNCHER</lockHash>
+			<nameHash>WEAPON_SNOWLAUNCHER</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_SNOWLAUNCHER</textLabel>
+			<weaponDesc>WTD_SNOWLAUNCHER</weaponDesc>
+			<weaponTT>WTT_SNOWLAUNCHER</weaponTT>
+			<weaponUppercase>WTU_SNOWLAUNCHER</weaponUppercase>
+			<id value = "32"/>
+		</Item>		
+	</weaponShopItems>
+</WeaponShopItemArray>	

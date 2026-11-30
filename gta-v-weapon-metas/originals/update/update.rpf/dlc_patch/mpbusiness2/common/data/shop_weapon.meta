@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_BULLPUPRIFLE</lockHash>
+			<nameHash>WEAPON_BULLPUPRIFLE</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_BULLRIFLE</textLabel>
+			<weaponDesc>WTD_BULLRIFLE</weaponDesc>
+			<weaponTT>WTT_BULLRIFLE</weaponTT>
+			<weaponUppercase>WTU_BULLRIFLE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_BULLPUPRIFLE_CLIP_01</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_BRIF_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_BULLPUPRIFLE_CLIP_02</componentName>
+					<cost value = "9950"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_BRIF_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_FLSH</componentName>
+					<cost value = "2575"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_SCOPE_SMALL</componentName>
+					<cost value = "11350"/>
+					<textLabel>WCT_SCOPE_SML</textLabel>
+					<componentDesc>WCD_SCOPE_SML</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP</componentName>
+					<cost value = "12500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_AFGRIP</componentName>
+					<cost value = "4275"/>
+					<textLabel>WCT_GRIP</textLabel>
+					<componentDesc>WCD_GRIP</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_BULLPUPRIFLE_VARMOD_LOW</componentName>
+					<cost value = "41500"/>
+					<textLabel>WCT_VAR_METAL</textLabel>
+					<componentDesc>WCD_VAR_BPR</componentDesc>
+				</Item>
+			</weaponComponents>
+			<availableInSP value="true" />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

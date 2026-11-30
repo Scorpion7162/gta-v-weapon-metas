@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_HEAVYPISTOL</lockHash>
+			<nameHash>WEAPON_HEAVYPISTOL</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_HVYPISTOL</textLabel>
+			<weaponDesc>WTD_HVYPISTOL</weaponDesc>
+			<weaponTT>WTT_HVYPISTOL</weaponTT>
+			<weaponUppercase>WTU_HVYPISTOL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_HEAVYPISTOL_CLIP_01</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_HPST_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_HEAVYPISTOL_CLIP_02</componentName>
+					<cost value = "9200"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_HPST_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_PI_FLSH</componentName>
+					<cost value = "1775"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_PI_SUPP</componentName>
+					<cost value = "12100"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_PI_SUPP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_SPECIALCARBINE</lockHash>
+			<nameHash>WEAPON_SPECIALCARBINE</nameHash>
+			<cost value ="14750"/>
+			<ammoCost value="108"/>
+			<textLabel>WT_SPCARBINE</textLabel>
+			<weaponDesc>WTD_SPCARBINE</weaponDesc>
+			<weaponTT>WTT_SPCARBINE</weaponTT>
+			<weaponUppercase>WTU_SPCARBINE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_SPECIALCARBINE_CLIP_01</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_SCRB_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_SPECIALCARBINE_CLIP_02</componentName>
+					<cost value = "9975"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_SCRB_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_FLSH</componentName>
+					<cost value = "2525"/>
+					<textLabel>WCT_FLASH</textLabel>
+					<componentDesc>WCD_FLASH</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_SCOPE_MEDIUM</componentName>
+					<cost value = "11550"/>
+					<textLabel>WCT_SCOPE_LRG</textLabel>
+					<componentDesc>WCD_SCOPE_LRG</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_SUPP_02</componentName>
+					<cost value = "12500"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_AR_SUPP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_AR_AFGRIP</componentName>
+					<cost value = "4350"/>
+					<textLabel>WCT_GRIP</textLabel>
+					<componentDesc>WCD_GRIP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

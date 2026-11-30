@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_MACHETE</lockHash>
+			<nameHash>WEAPON_MACHETE</nameHash>
+			<cost value ="14500"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_MACHETE</textLabel>
+			<weaponDesc>WTD_MACHETE</weaponDesc>
+			<weaponTT>WTT_MACHETE</weaponTT>
+			<weaponUppercase>WTU_MACHETE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_MACHINEPISTOL</lockHash>
+			<nameHash>WEAPON_MACHINEPISTOL</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_MCHPIST</textLabel>
+			<weaponDesc>WTD_MCHPIST</weaponDesc>
+			<weaponTT>WTT_MCHPIST</weaponTT>
+			<weaponUppercase>WTU_MCHPIST</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_MACHINEPISTOL_CLIP_01</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_CLIP1</textLabel>
+					<componentDesc>WCD_MCHP_CLIP1</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_MACHINEPISTOL_CLIP_02</componentName>
+					<cost value = "9200"/>
+					<textLabel>WCT_CLIP2</textLabel>
+					<componentDesc>WCD_MCHP_CLIP2</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_AT_PI_SUPP</componentName>
+					<cost value = "12100"/>
+					<textLabel>WCT_SUPP</textLabel>
+					<componentDesc>WCD_PI_SUPP</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

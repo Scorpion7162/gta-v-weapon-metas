@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+  <weaponShopItems>
+    <Item>
+      <lockHash>CU_WEP_BOTTLE</lockHash>
+      <cost value="300" />
+      <textLabel>WT_BOTTLE</textLabel>
+      <ammoCost value="100" />
+      <nameHash>WEAPON_BOTTLE</nameHash>
+      <weaponDesc>WTD_BOTTLE</weaponDesc>
+      <weaponTT>WTT_BOTTLE</weaponTT>
+      <weaponUppercase>WTU_BOTTLE</weaponUppercase>
+      <weaponComponents />
+	   <availableInSP value="true" />
+    </Item>
+    <Item>
+      <lockHash>CU_WEP_SNSPISTOL</lockHash>
+      <cost value="2750" />
+      <textLabel>WT_SNSPISTOL</textLabel>
+      <ammoCost value="10" />
+      <nameHash>WEAPON_SNSPISTOL</nameHash>
+      <weaponDesc>WTD_SNSPISTOL</weaponDesc>
+      <weaponTT>WTT_SNSPISTOL</weaponTT>
+      <weaponUppercase>WTU_SNSPISTOL</weaponUppercase>
+      <weaponComponents>
+        <Item>
+          <lockHash />
+          <cost value="50" />
+          <textLabel>WCT_CLIP1</textLabel>
+          <componentName>COMPONENT_SNSPISTOL_CLIP_01</componentName>
+          <componentDesc>WCD_SNSP_CLIP1</componentDesc>
+          <id value="0" />
+        </Item>
+        <Item>
+          <lockHash />
+          <cost value="9150" />
+          <textLabel>WCT_CLIP2</textLabel>
+          <componentName>COMPONENT_SNSPISTOL_CLIP_02</componentName>
+          <componentDesc>WCD_SNSP_CLIP2</componentDesc>
+          <id value="0" />
+        </Item>
+		<Item>
+			<componentName>COMPONENT_SNSPISTOL_VARMOD_LOWRIDER</componentName>
+			<cost value = "34750"/>
+			<textLabel>WCT_VAR_WOOD</textLabel>
+			<componentDesc>WCD_VAR_SNS</componentDesc>
+		</Item>
+      </weaponComponents>
+	   <availableInSP value="true" />
+    </Item>
+  </weaponShopItems>
+  <nameHash>None</nameHash>
+</WeaponShopItemArray>

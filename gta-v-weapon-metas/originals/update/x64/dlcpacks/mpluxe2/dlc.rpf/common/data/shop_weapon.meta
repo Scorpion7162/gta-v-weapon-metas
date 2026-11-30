@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_KNUCKLE</lockHash>
+			<nameHash>WEAPON_KNUCKLE</nameHash>
+			<cost value ="165000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_KNUCKLE</textLabel>
+			<weaponDesc>WTD_KNUCKLE</weaponDesc>
+			<weaponTT>WTT_KNUCKLE</weaponTT>
+			<weaponUppercase>WTU_KNUCKLE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_BASE</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_01</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_PIMP</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_02</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_BALLAS</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_BG</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_DOLLAR</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_DLR</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_DIAMOND</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_DMD</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_HATE</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_HT</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_LOVE</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_LV</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_PLAYER</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_PC</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_KING</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_SLG</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+				<Item>
+					<componentName>COMPONENT_KNUCKLE_VARMOD_VAGOS</componentName>
+					<cost value = "50"/>
+					<textLabel>WCT_KNUCK_VG</textLabel>
+					<componentDesc>WCD_VAR_DESC</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_MKPISTOL</lockHash>
+			<nameHash>WEAPON_MARKSMANPISTOL</nameHash>
+			<cost value ="1000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_MKPISTOL</textLabel>
+			<weaponDesc>WTD_MKPISTOL</weaponDesc>
+			<weaponTT>WTT_MKPISTOL</weaponTT>
+			<weaponUppercase>WTU_MKPISTOL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

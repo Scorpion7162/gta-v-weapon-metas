@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_RAYPISTOL</lockHash>
+			<nameHash>WEAPON_RAYPISTOL</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_RAYPISTOL</textLabel>
+			<weaponDesc>WTD_RAYPISTOL</weaponDesc>
+			<weaponTT>WTT_RAYPISTOL</weaponTT>
+			<weaponUppercase>WTU_RAYPISTOL</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents>
+				<Item>
+					<componentName>COMPONENT_RAYPISTOL_VARMOD_XMAS18</componentName>
+					<cost value = "30000"/>
+					<textLabel>WCT_VAR_RAY18</textLabel>
+					<componentDesc>WCD_VAR_RAY18</componentDesc>
+				</Item>
+			</weaponComponents>
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_RAYCARBINE</lockHash>
+			<nameHash>WEAPON_RAYCARBINE</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_RAYCARBINE</textLabel>
+			<weaponDesc>WTD_RAYCARBINE</weaponDesc>
+			<weaponTT>WTT_RAYCARBINE</weaponTT>
+			<weaponUppercase>WTU_RAYCARBINE</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_RAYMINIGUN</lockHash>
+			<nameHash>WEAPON_RAYMINIGUN</nameHash>
+			<cost value ="3750"/>
+			<ammoCost value="100"/>
+			<textLabel>WT_RAYMINIGUN</textLabel>
+			<weaponDesc>WTD_RAYMINIGUN</weaponDesc>
+			<weaponTT>WTT_RAYMINIGUN</weaponTT>
+			<weaponUppercase>WTU_RAYMINIGUN</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	

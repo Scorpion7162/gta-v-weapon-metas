@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WeaponShopItemArray>
+	<weaponShopItems>
+		<Item>
+			<lockHash>CU_WEP_FIREWORK</lockHash>
+			<nameHash>WEAPON_FIREWORK</nameHash>
+			<cost value ="65000"/>
+			<ammoCost value="1200"/>
+			<textLabel>WT_FIREWRK</textLabel>
+			<weaponDesc>WTD_FIREWRK</weaponDesc>
+			<weaponTT>WTT_FIREWRK</weaponTT>
+			<weaponUppercase>WTU_FIREWRK</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+			<availableInSP value="true" />
+		</Item>
+		<Item>
+			<lockHash>CU_WEP_MUSKET</lockHash>
+			<nameHash>WEAPON_MUSKET</nameHash>
+			<cost value ="21400"/>
+			<ammoCost value="15"/>
+			<textLabel>WT_MUSKET</textLabel>
+			<weaponDesc>WTD_MUSKET</weaponDesc>
+			<weaponTT>WTT_MUSKET</weaponTT>
+			<weaponUppercase>WTU_MUSKET</weaponUppercase>
+			<id value = "32"/>
+			<weaponComponents />
+			<availableInSP value="true" />
+		</Item>
+	</weaponShopItems>
+</WeaponShopItemArray>	
